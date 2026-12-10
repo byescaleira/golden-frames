@@ -1,27 +1,27 @@
-# Projeto: <nome>
+# Project: <nome>
 
-> Copie para `projects/<nome>/spec.md` e preencha. O Claude pergunta o que estiver em branco.
+> Copy to `projects/<nome>/spec.md` and fill in. Claude asks about anything left blank.
 
-## Essencial
-- **Tema:** (ex.: 5 anos de namoro, viagem para X, aniversário de Y)
-- **Pasta de vídeos:** (ex.: `D:/footage/osmo-pocket-3`)
-- **Música:** (caminho do arquivo e nome da faixa)
-- **Duração:** (ex.: 45 s)
-- **Formato:** quadrado 1080 + master 2160 (padrão)
-- **Plataforma:** (Instagram feed / Reels / pessoal)
+## Essentials
+- **Theme:** (e.g., 5 years together, trip to X, Y's birthday)
+- **Video folder:** (e.g., `D:/footage/osmo-pocket-3`)
+- **Music:** (file path and track name)
+- **Duration:** (e.g., 45 s)
+- **Format:** square 1080 + master 2160 (default)
+- **Platform:** (Instagram feed / Reels / personal)
 
-## Pessoas
-- **Quem é o assunto:** (ex.: o casal; descreva aparência para facilitar a triagem)
-- **Quem não deve aparecer em destaque:** (família, colegas…)
+## People
+- **Who the subject is:** (e.g., the couple; describe their looks to make the triage easier)
+- **Who should not appear prominently:** (family, coworkers…)
 
-## Excluir
-- (ex.: cenas de avião, academia, telas de computador, comida sem pessoas)
+## Exclude
+- (e.g., airplane scenes, gym, computer screens, food with no people)
 
-## Textos
-- **Abertura:** número + palavra (ex.: `5` / `ANOS`)
-- **Fecho:** linha pequena + frase em itálico (ex.: `CINCO ANOS` / `de nós.`)
+## Texts
+- **Opening:** number + word (e.g., `5` / `ANOS`)
+- **Closing:** small line + italic phrase (e.g., `CINCO ANOS` / `de nós.`)
 
-## Estilo
-- **Perfil:** `golden-frames` (padrão) ou um perfil de `styles/`
-- **Clima da música:** (calmo do início / parte final mais intensa)
-- **Observações:**
+## Style
+- **Profile:** `golden-frames` (default) or a profile from `styles/`
+- **Music mood:** (calm from the start / more intense final part)
+- **Notes:**
