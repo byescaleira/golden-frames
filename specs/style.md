@@ -1,41 +1,41 @@
-# Estilo golden-frames
+# golden-frames style
 
-O padrão da casa: vlog cinematográfico, afetivo e calmo, feito para ser assistido em silêncio e com atenção. O ponto de partida é o perfil `styles/golden-frames.json`. Os perfis extraídos de vídeos de referência (`tools/reference_profile.py`) ajustam esses números.
+The house default: a cinematic, affectionate and calm vlog, made to be watched in silence and with attention. The starting point is the `styles/golden-frames.json` profile. Profiles extracted from reference videos (`tools/reference_profile.py`) adjust these numbers.
 
-## Narrativa
-- **Abertura (0 a ~11 s):** 4 a 5 cenas lentas, com push-in de 5%. Começar por um plano simbólico (sombras, mãos, paisagem) com o título por cima, depois rostos sorrindo.
-- **Meio:** a jornada em ordem mais ou menos cronológica, alternando pessoas e lugares. Nunca duas paisagens seguidas sem pessoas.
-- **Fecho:** o momento mais afetivo (selfie dos dois, abraço com o rosto visível) dura mais e recebe o título final.
+## Narrative
+- **Opening (0 to ~11 s):** 4 to 5 slow scenes, with a 5% push-in. Start with a symbolic shot (shadows, hands, landscape) with the title over it, then smiling faces.
+- **Middle:** the journey in more or less chronological order, alternating people and places. Never two landscapes in a row without people.
+- **Closing:** the most affectionate moment (selfie of the two, a hug with the face visible) lasts longer and gets the final title.
 
-## Ritmo
-| Trecho da música | Duração da cena | Corte |
+## Rhythm
+| Part of the music | Scene length | Cut |
 |---|---|---|
-| Introdução / piano solo | 2,5 a 3,5 s | início de frase |
-| Desenvolvimento | 1,8 a 2,6 s | início ou meio de frase |
-| Final da peça | 2 s ou mais, a última com 2 s ou mais | frase, com fade |
+| Introduction / solo piano | 2.5 to 3.5 s | start of a phrase |
+| Development | 1.8 to 2.6 s | start or middle of a phrase |
+| End of the piece | 2 s or more, the last one 2 s or more | phrase, with fade |
 
-## Enquadramento
-- **Formato:** quadrado 1:1. Entrega em 1080 (Instagram) e master em 2160.
-- **Recorte:** `cx` centraliza os rostos. `zoom` de 1,2 a 2,2 com `cy` de ~0,4 fecha da cintura para cima.
-- **Movimento:** push-in só na abertura. No resto, o movimento do próprio clipe.
+## Framing
+- **Format:** square 1:1. Delivery at 1080 (Instagram) and master at 2160.
+- **Crop:** `cx` centers the faces. `zoom` from 1.2 to 2.2 with `cy` of ~0.4 tightens to waist up.
+- **Movement:** push-in only in the opening. In the rest, the clip's own movement.
 
-## Cor: "cinema quente"
-1. **Normalização por cena** (`tools/grade_build.py`):
-   - Ponto de preto em p1 × 0,85 (máximo 0,16), que tira a névoa do LOG.
-   - Ponto de branco em p99.
-   - Mediana: 0,46 de dia, 0,30 à noite.
-   - Balanço de branco gray-world parcial: 55% de dia, 35% à noite, para manter o calor das luzes.
-   - Saturação levada a 0,40 de dia e 0,34 à noite.
-2. **Look comum, aplicado a todas as cenas:**
-   - Curva em S suave, com pretos lavados (0,035) e altas luzes que rolam até 0,955.
-   - Sombras verde-água e altas luzes quentes.
-   - Azuis puxados para o verde-água, verdes mais discretos e pele preservada.
-   - Halation quente: brilho desfocado das luzes misturado em modo *screen*, com 22% de intensidade.
-   - Vinheta suave e grão fino.
-3. **Ajuste manual:** `exp` na cena (< 1 clareia) quando um rosto fica escuro contra o céu ou à noite.
+## Color: "warm cinema"
+1. **Per-scene normalization** (`tools/grade_build.py`):
+   - Black point at p1 × 0.85 (maximum 0.16), which removes the LOG haze.
+   - White point at p99.
+   - Median: 0.46 by day, 0.30 at night.
+   - Partial gray-world white balance: 55% by day, 35% at night, to keep the warmth of the lights.
+   - Saturation brought to 0.40 by day and 0.34 at night.
+2. **Common look, applied to all scenes:**
+   - Soft S curve, with washed blacks (0.035) and highlights that roll off to 0.955.
+   - Teal shadows and warm highlights.
+   - Blues pulled toward teal, greens more discreet and skin preserved.
+   - Warm halation: blurred glow of the lights blended in *screen* mode, at 22% strength.
+   - Soft vignette and fine grain.
+3. **Manual adjustment:** `exp` on the scene (< 1 brightens) when a face is dark against the sky or at night.
 
-## Tipografia
-- **Abertura:** número grande em Bodoni, uma linha fina e uma palavra em Gill Sans caixa-alta, com tracking largo (~0,75 em).
-- **Fecho:** linha pequena em Gill Sans caixa-alta, com a frase em Garamond itálico por baixo, no terço inferior.
-- **Cor e animação:** branco a ~92%, com sombra difusa por trás (blur 12, 80%). Entra com fade de 1 s e sobe 10 px devagar.
-- **Duração:** o título de abertura fica dentro da primeira cena e nunca invade a segunda.
+## Typography
+- **Opening:** large number in Bodoni, a thin line and a word in uppercase Gill Sans, with wide tracking (~0.75 em).
+- **Closing:** small line in uppercase Gill Sans, with the phrase in italic Garamond underneath, in the lower third.
+- **Color and animation:** white at ~92%, with a diffuse shadow behind (blur 12, 80%). Enters with a 1 s fade and slowly rises 10 px.
+- **Duration:** the opening title stays inside the first scene and never spills into the second.

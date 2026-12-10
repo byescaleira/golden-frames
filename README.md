@@ -86,7 +86,7 @@ Project work folders (`projects/*/work/`), media files and the frame sheets of r
 | [Agents](CLAUDE.md) | Rules for Claude in this repository |
 | [Docs index](docs/README.md) | Everything above in one list |
 
-The specs, the skill and `CLAUDE.md` are in Portuguese.
+The specs are in English. The skill and `CLAUDE.md` stay in Portuguese.
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="docs/readme/mark-dark.svg"><img src="docs/readme/mark-light.svg" alt="" width="24"></picture> License
 

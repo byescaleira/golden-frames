@@ -1,6 +1,6 @@
 # golden-frames documents
 
-The documents of this repository. The specs, the skill and `CLAUDE.md` are in Portuguese; this index is in English.
+The documents of this repository. The specs are in English; the skill and `CLAUDE.md` stay in Portuguese.
 
 | Document | What it holds |
 | --- | --- |
