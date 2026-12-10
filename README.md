@@ -1,25 +1,16 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/readme/header-dark.svg">
-  <img src="docs/readme/header-light.svg" alt="golden-frames. Spec-driven cinematic video editing by Claude" width="100%">
+  <img src="docs/readme/header-light.svg" alt="golden-frames" width="100%">
 </picture>
 
-<p align="center">
-<img alt="Python 3.10+" src="https://img.shields.io/badge/python-3.10+-62626a?labelColor=232227&logo=python&logoColor=white">
-<img alt="ffmpeg" src="https://img.shields.io/badge/ffmpeg-required-62626a?labelColor=232227&logo=ffmpeg&logoColor=white">
-<img alt="Claude Code skill" src="https://img.shields.io/badge/claude%20code-skill-62626a?labelColor=232227">
-<img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-62626a?labelColor=232227">
-</p>
+![Python 3.10+](https://img.shields.io/badge/python-3.10+-62626a?labelColor=232227&logo=python&logoColor=white)
+![ffmpeg](https://img.shields.io/badge/ffmpeg-required-62626a?labelColor=232227&logo=ffmpeg&logoColor=white)
+![Claude Code skill](https://img.shields.io/badge/claude%20code-skill-62626a?labelColor=232227)
+![License: MIT](https://img.shields.io/badge/license-MIT-62626a?labelColor=232227)
 
-<p align="center">
-Spec-driven cinematic video editing by Claude: point it at a folder of your footage and a song, and it edits a warm, calm, square video.<br>
-Nothing is generated with AI. It only cuts, frames, retimes, grades and titles the real footage.
-</p>
+**Spec-driven cinematic video editing by Claude: point it at a folder of your footage and a song, and it edits a warm, calm, square video.** Nothing is generated with AI. It only cuts, frames, retimes, grades and titles the real footage.
 
-<p align="center">
-<a href="#-status">Status</a> · <a href="#-features">Features</a> · <a href="#-getting-started">Getting started</a> · <a href="#-documentation">Documentation</a> · <a href="#-license">License</a>
-</p>
-
-## <picture><source media="(prefers-color-scheme: dark)" srcset="docs/readme/mark-dark.svg"><img src="docs/readme/mark-light.svg" alt="" width="24"></picture> Status
+## Status
 
 A personal project. Early version: one commit on `main`, no tags or releases yet.
 
@@ -30,7 +21,7 @@ A personal project. Early version: one commit on `main`, no tags or releases yet
 | Delivers | A square video: 1080 in H.264 for social media and a 2160 master in 10-bit HEVC |
 | Made for | Short videos from your own footage and music: anniversaries, trips, vlogs |
 
-## <picture><source media="(prefers-color-scheme: dark)" srcset="docs/readme/mark-dark.svg"><img src="docs/readme/mark-light.svg" alt="" width="24"></picture> Features
+## Features
 
 - **Reads the whole footage folder.** It probes every clip for length, frame rate and format, and builds contact sheets with three frames per clip.
 - **Cuts on the song's phrases.** It measures the song's energy, onsets and tempo, and proposes cuts where a phrase starts, not on every beat.
@@ -39,7 +30,7 @@ A personal project. Early version: one commit on `main`, no tags or releases yet
 - **Checks before delivery.** The review counts the frames against the edit, measures loudness and builds a sheet with one frame per shot. Metadata and one chapter per shot are added without re-encoding.
 - **Styles from references.** It measures videos you like (cut rhythm, cuts on the music, color) so Claude can propose a new style from the numbers.
 
-## <picture><source media="(prefers-color-scheme: dark)" srcset="docs/readme/mark-dark.svg"><img src="docs/readme/mark-light.svg" alt="" width="24"></picture> Getting started
+## Getting started
 
 1. Put `ffmpeg` and `ffprobe` on your `PATH`. The "full" build with `libx265` is recommended; the 2160 master uses it.
 2. Install the Python packages:
@@ -73,7 +64,7 @@ Each step is also a script you can run from the repository root:
 
 Project work folders (`projects/*/work/`), media files and the frame sheets of reference videos stay out of git.
 
-## <picture><source media="(prefers-color-scheme: dark)" srcset="docs/readme/mark-dark.svg"><img src="docs/readme/mark-light.svg" alt="" width="24"></picture> Documentation
+## Documentation
 
 | Document | What it holds |
 | --- | --- |
@@ -88,13 +79,10 @@ Project work folders (`projects/*/work/`), media files and the frame sheets of r
 
 The specs are in English. The skill and `CLAUDE.md` stay in Portuguese.
 
-## <picture><source media="(prefers-color-scheme: dark)" srcset="docs/readme/mark-dark.svg"><img src="docs/readme/mark-light.svg" alt="" width="24"></picture> License
+## License
 
 MIT. See [LICENSE](LICENSE). No fonts, music or footage are included in this repository. The music and footage you use in your projects still belong to their owners.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/readme/footer-dark.svg">
-  <img src="docs/readme/footer-light.svg" alt="byescaleira" width="100%">
-</picture>
+---
 
-<p align="center"><sub>Part of <a href="https://byescaleira.com">byescaleira</a></sub></p>
+<sub>Part of <a href="https://byescaleira.com">byescaleira</a></sub>
